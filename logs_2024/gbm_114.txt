@@ -1,0 +1,17 @@
+gbm: pooled model done in 1s
+  20/122 hospitals, 5s
+  40/122 hospitals, 10s
+  60/122 hospitals, 14s
+  80/122 hospitals, 19s
+  100/122 hospitals, 24s
+  120/122 hospitals, 29s
+seed 114, model class gbm: 122 hospitals
+mean test AUROC: local gbm 0.8049, local logistic 0.8103; mean loss of local logistic minus local gbm: -0.00052
+     eps  delta              method  loss_harm  cal_harm_sig  either_sig  cal_point_above  nonlocal  mean_loss_diff  auroc_gain
+0  0.005  0.010  pooled (unclipped)          3             4           6               56       NaN         0.00250     0.00640
+1  0.005  0.010    certified pooled          0             0           0                0      17.0         0.00002     0.00027
+2  0.010  0.015  pooled (unclipped)          0             2           2               33       NaN         0.00250     0.00640
+3  0.010  0.015    certified pooled          0             0           0                0      60.0         0.00014     0.00190
+4  0.020  0.020  pooled (unclipped)          0             0           0               19       NaN         0.00250     0.00640
+5  0.020  0.020    certified pooled          0             0           0                0     105.0        -0.00003     0.00853
+total 30s

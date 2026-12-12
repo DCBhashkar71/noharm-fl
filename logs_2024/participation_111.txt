@@ -1,0 +1,1 @@
+seed 111: 122 hospitals, d = 54, N = 943566, median distance 5.309

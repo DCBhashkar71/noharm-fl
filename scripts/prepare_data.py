@@ -11,6 +11,7 @@ out = Path(sys.argv[2]) if len(sys.argv) > 2 else ROOT / f"data/interim/sparcs_{
 f = glob.glob(str(ROOT / f"data/raw/sparcs/{year}/*.csv"))[0]
 df = pd.read_csv(f, dtype=str, low_memory=False)
 df.columns = df.columns.str.strip().str.lower().str.replace(" ", "_")
+df["age_group"] = df["age_group"].str.replace("-", " to ", regex=False)
 need = ["permanent_facility_id", "facility_name", "patient_disposition", "age_group", "gender", "race", "ethnicity",
         "type_of_admission", "emergency_department_indicator", "payment_typology_1", "ccsr_diagnosis_code"]
 missing = [c for c in need if c not in df.columns]

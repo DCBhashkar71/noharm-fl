@@ -1,0 +1,4 @@
+seed 110: hospitals 122; non-local at alpha 0.05: 57, at alpha/122 (simultaneous): 6
+equalized-odds gap (mean over hospitals): local 0.1069, pooled 0.1014, certified 0.1064
+Wilcoxon, pooled vs local loss difference: median +0.00200, p = 6.55e-10
+Wilcoxon, certified vs local loss difference: median +0.000000, p = 1.22e-04

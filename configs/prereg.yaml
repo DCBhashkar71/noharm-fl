@@ -167,3 +167,11 @@ amendment_24:
   maxfl: two variants, weight sigma(F_k - rho_k) as in Algorithm 1 and sigma*(1-sigma) from the objective's gradient; rho_k = local model training loss; 50 rounds, 10 inner iterations, unscaled; hospitals outside the 126 get the weight at F=rho
   seeds: 110-114
   not_run: FedIDA (different fairness target, unspecified hyperparameters); Fair and Consistent FL (demographic-parity constraint and gradient-hull solver not implemented)
+amendment_25:
+  date: 2026-12-11
+  purpose: SPARCS 2024 experiments requested by faculty; written after cohort checks (row, death, hospital and category counts) and before any model was fitted on or tested on 2024
+  data_2024: "adults, F/M, excluding Calvary; 1,887,335 rows, 51,219 deaths, 203 hospitals, 122 with >= 100 deaths; adult death rate 2.71% against 3.16% in 2022; 197 hospital IDs shared with 2022"
+  data_fix: "The 2024 file writes age groups with hyphens (0-17, 18-29, ...). They are recoded to the 2022 labels (0 to 17, 18 to 29, ...) before children are excluded and age bands are formed. The apostrophe difference in one patient_disposition label does not affect the outcome (Expired only)."
+  test_a_temporal: "As amendment_7 with test year 2024: models, certification and choices from 2022 (seeds 110-114), tested on adult 2024 discharges; hospitals with fewer than 200 are skipped and counted. No pass/fail criterion."
+  test_b_within_2024: "Full certificate of amendment_5 rerun on 2024 only (own train/cert/test splits, seeds 110-114, minimum 100 deaths); candidates, bounds and tolerances unchanged"
+  test_b_criterion: "as amendment_5: certified choices harm 0 hospitals beyond eps or delta on every seed at all three (eps, delta) pairs; any harm is reported"

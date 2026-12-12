@@ -1,0 +1,17 @@
+seed 116, features without APR fields, minimum deaths 100, loss test: betting
+pooled model done in 1s
+seed 116: 122 hospitals, mean groups tested 7.0, local mean AUROC 0.8130
+      eps  delta                   method  loss_harm  cal_harm_sig  either_sig  cal_point_above  nonlocal  mean_loss_diff  auroc_gain
+0   0.005  0.010       pooled (unclipped)          2             4           6               57       NaN         0.00304     0.00033
+1   0.005  0.010  fine-tuning (unclipped)          0             0           0                1       NaN        -0.00036     0.00363
+2   0.005  0.010         certified pooled          0             0           0                0      15.0         0.00003     0.00002
+3   0.005  0.010     certified fine-tuned          0             0           0                0      20.0        -0.00000     0.00010
+4   0.010  0.015       pooled (unclipped)          0             1           1               35       NaN         0.00304     0.00033
+5   0.010  0.015  fine-tuning (unclipped)          0             0           0                0       NaN        -0.00036     0.00363
+6   0.010  0.015         certified pooled          0             0           0                0      58.0         0.00026     0.00084
+7   0.010  0.015     certified fine-tuned          0             0           0                0      57.0        -0.00005     0.00078
+8   0.020  0.020       pooled (unclipped)          0             0           0               18       NaN         0.00304     0.00033
+9   0.020  0.020  fine-tuning (unclipped)          0             0           0                0       NaN        -0.00036     0.00363
+10  0.020  0.020         certified pooled          0             0           0                0     104.0         0.00062     0.00257
+11  0.020  0.020     certified fine-tuned          0             0           0                0     104.0        -0.00028     0.00286
+total 36s

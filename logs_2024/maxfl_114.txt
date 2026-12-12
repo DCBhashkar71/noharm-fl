@@ -1,0 +1,31 @@
+rho computed at 5s; mean rho 0.1057; pooled mean loss at those hospitals 0.1133
+MaxFL-alg: done at 12s; hospitals with F_k < rho_k on training: 0 of 122 (pooled: 0)
+MaxFL-grad: done at 18s; hospitals with F_k < rho_k on training: 0 of 122 (pooled: 0)
+  20/122 hospitals, 19s
+  40/122 hospitals, 21s
+  60/122 hospitals, 23s
+  80/122 hospitals, 25s
+  100/122 hospitals, 26s
+  120/122 hospitals, 29s
+seed 114: 122 hospitals
+      eps  delta                method  loss_harm  cal_harm_sig  either_sig  nonlocal  mean_loss_diff  auroc_gain
+0   0.005  0.010                  pool          1             3           4       NaN         0.00302     0.00097
+1   0.005  0.010        pool certified          0             0           0      17.0         0.00003     0.00017
+2   0.005  0.010             maxfl_alg          2             5           6       NaN         0.00335    -0.00072
+3   0.005  0.010   maxfl_alg certified          0             0           0      16.0         0.00008    -0.00033
+4   0.005  0.010            maxfl_grad          2             5           6       NaN         0.00334    -0.00075
+5   0.005  0.010  maxfl_grad certified          0             0           0      16.0         0.00008    -0.00033
+6   0.010  0.015                  pool          0             2           2       NaN         0.00302     0.00097
+7   0.010  0.015        pool certified          0             0           0      59.0         0.00024     0.00099
+8   0.010  0.015             maxfl_alg          0             2           2       NaN         0.00335    -0.00072
+9   0.010  0.015   maxfl_alg certified          0             0           0      58.0         0.00034     0.00014
+10  0.010  0.015            maxfl_grad          0             2           2       NaN         0.00334    -0.00075
+11  0.010  0.015  maxfl_grad certified          0             0           0      58.0         0.00034     0.00014
+12  0.020  0.020                  pool          0             0           0       NaN         0.00302     0.00097
+13  0.020  0.020        pool certified          0             0           0     104.0         0.00032     0.00465
+14  0.020  0.020             maxfl_alg          0             0           0       NaN         0.00335    -0.00072
+15  0.020  0.020   maxfl_alg certified          0             0           0     102.0         0.00043     0.00306
+16  0.020  0.020            maxfl_grad          0             0           0       NaN         0.00334    -0.00075
+17  0.020  0.020  maxfl_grad certified          0             0           0     102.0         0.00043     0.00307
+hospitals where the model beats local on test loss (GM-APPEAL numerator): pool 34, maxfl_alg 29, maxfl_grad 29
+total 29s

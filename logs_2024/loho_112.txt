@@ -1,0 +1,16 @@
+  20/122 hospitals, 20s
+  40/122 hospitals, 40s
+  60/122 hospitals, 60s
+  80/122 hospitals, 80s
+  100/122 hospitals, 100s
+  120/122 hospitals, 120s
+seed 112: 122 hospitals, leave-one-hospital-out
+     eps  delta                                 method  loss_harm  cal_harm_sig  either_sig  cal_point_above  nonlocal  mean_loss_diff  auroc_gain
+0  0.005  0.010  pooled, hospital left out (unclipped)          5             8          11               58       NaN         0.00329     0.00035
+1  0.005  0.010       certified, new-hospital protocol          0             0           0                0      15.0         0.00005     0.00005
+2  0.010  0.015  pooled, hospital left out (unclipped)          1             2           2               33       NaN         0.00329     0.00035
+3  0.010  0.015       certified, new-hospital protocol          0             0           0                0      58.0         0.00018     0.00148
+4  0.020  0.020  pooled, hospital left out (unclipped)          0             1           1               22       NaN         0.00329     0.00035
+5  0.020  0.020       certified, new-hospital protocol          0             0           0                0     105.0         0.00047     0.00365
+for comparison, the ordinary pooled model (hospital included): mean loss diff 0.00312, AUROC gain 0.00068
+total 123s

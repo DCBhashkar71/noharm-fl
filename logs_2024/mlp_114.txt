@@ -1,0 +1,17 @@
+mlp: pooled model done in 9s
+  20/122 hospitals, 42s
+  40/122 hospitals, 79s
+  60/122 hospitals, 105s
+  80/122 hospitals, 141s
+  100/122 hospitals, 185s
+  120/122 hospitals, 235s
+seed 114, model class mlp: 122 hospitals
+mean test AUROC: local mlp 0.7937, local logistic 0.8103; mean loss of local logistic minus local mlp: -0.00337
+     eps  delta              method  loss_harm  cal_harm_sig  either_sig  cal_point_above  nonlocal  mean_loss_diff  auroc_gain
+0  0.005  0.010  pooled (unclipped)          0             7           7               48       NaN        -0.00196     0.02334
+1  0.005  0.010    certified pooled          0             0           0                0      31.0        -0.00068     0.00469
+2  0.010  0.015  pooled (unclipped)          0             1           1               27       NaN        -0.00196     0.02334
+3  0.010  0.015    certified pooled          0             0           0                0      69.0        -0.00154     0.01240
+4  0.020  0.020  pooled (unclipped)          0             0           0               16       NaN        -0.00196     0.02334
+5  0.020  0.020    certified pooled          0             0           0                0     109.0        -0.00239     0.02049
+total 239s

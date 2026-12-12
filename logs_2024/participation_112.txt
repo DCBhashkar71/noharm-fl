@@ -1,0 +1,1 @@
+seed 112: 122 hospitals, d = 53, N = 943566, median distance 5.355

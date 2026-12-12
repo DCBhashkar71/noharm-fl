@@ -1,0 +1,43 @@
+pool80 fitted at 6s
+local baselines done at 8s
+  eps 0.005 rho 0.01: constraint-split violations 27 (pool80: 24), mean constraint loss 0.10524
+  eps 0.005 rho 0.05: constraint-split violations 29 (pool80: 24), mean constraint loss 0.10550
+eps 0.005: chosen rho 0.01 at 22s
+  eps 0.01 rho 0.01: constraint-split violations 13 (pool80: 14), mean constraint loss 0.10524
+  eps 0.01 rho 0.05: constraint-split violations 13 (pool80: 14), mean constraint loss 0.10557
+eps 0.01: chosen rho 0.01 at 36s
+  eps 0.02 rho 0.01: constraint-split violations 3 (pool80: 3), mean constraint loss 0.10522
+  eps 0.02 rho 0.05: constraint-split violations 2 (pool80: 3), mean constraint loss 0.10551
+eps 0.02: chosen rho 0.05 at 44s
+  20/122 hospitals, 47s
+  40/122 hospitals, 49s
+  60/122 hospitals, 51s
+  80/122 hospitals, 54s
+  100/122 hospitals, 57s
+  120/122 hospitals, 60s
+seed 110: 122 hospitals
+      eps  delta               method  loss_harm  cal_harm_sig  either_sig  nonlocal  mean_loss_diff  auroc_gain
+0   0.005  0.010                 pool          3             6           8       NaN         0.00315     0.00104
+1   0.005  0.010       pool certified          0             0           0      17.0         0.00005     0.00011
+2   0.005  0.010               pool80          3             6           8       NaN         0.00309     0.00133
+3   0.005  0.010     pool80 certified          0             0           0      17.0         0.00004     0.00015
+4   0.005  0.010            pd_e0.005          3             5           7       NaN         0.00310     0.00109
+5   0.005  0.010  pd_e0.005 certified          0             0           0      17.0         0.00006     0.00004
+6   0.010  0.015                 pool          0             3           3       NaN         0.00315     0.00104
+7   0.010  0.015       pool certified          0             0           0      57.0         0.00024     0.00105
+8   0.010  0.015               pool80          0             3           3       NaN         0.00309     0.00133
+9   0.010  0.015     pool80 certified          0             0           0      57.0         0.00021     0.00114
+10  0.010  0.015             pd_e0.01          0             3           3       NaN         0.00311     0.00103
+11  0.010  0.015   pd_e0.01 certified          0             0           0      57.0         0.00028     0.00074
+12  0.020  0.020                 pool          0             1           1       NaN         0.00315     0.00104
+13  0.020  0.020       pool certified          0             0           0     105.0         0.00043     0.00445
+14  0.020  0.020               pool80          0             1           1       NaN         0.00309     0.00133
+15  0.020  0.020     pool80 certified          0             0           0     105.0         0.00036     0.00487
+16  0.020  0.020             pd_e0.02          0             1           1       NaN         0.00336     0.00026
+17  0.020  0.020   pd_e0.02 certified          0             0           0     105.0         0.00064     0.00313
+
+C3 decision quantities (this seed):
+  eps 0.005: certified share pd 17 vs pool80 17 (gain 0, McNemar p 1.000); uncertified AUROC cost 0.0002
+  eps 0.01: certified share pd 57 vs pool80 57 (gain 0, McNemar p 1.000); uncertified AUROC cost 0.0003
+  eps 0.02: certified share pd 105 vs pool80 105 (gain 0, McNemar p 1.000); uncertified AUROC cost 0.0011
+total 61s

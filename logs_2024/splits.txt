@@ -1,0 +1,15 @@
+seed 105 {'train': 0.4999, 'test': 0.2501, 'cert': 0.25}
+seed 106 {'train': 0.4999, 'test': 0.2501, 'cert': 0.25}
+seed 107 {'train': 0.4999, 'test': 0.2501, 'cert': 0.25}
+seed 108 {'train': 0.4999, 'test': 0.2501, 'cert': 0.25}
+seed 109 {'train': 0.4999, 'test': 0.2501, 'cert': 0.25}
+seed 115 {'train': 0.4999, 'test': 0.2501, 'cert': 0.25}
+seed 116 {'train': 0.4999, 'test': 0.2501, 'cert': 0.25}
+seed 117 {'train': 0.4999, 'test': 0.2501, 'cert': 0.25}
+seed 118 {'train': 0.4999, 'test': 0.2501, 'cert': 0.25}
+seed 119 {'train': 0.4999, 'test': 0.2501, 'cert': 0.25}
+seed 120 {'train': 0.4999, 'test': 0.2501, 'cert': 0.25}
+seed 121 {'train': 0.4999, 'test': 0.2501, 'cert': 0.25}
+seed 122 {'train': 0.4999, 'test': 0.2501, 'cert': 0.25}
+seed 123 {'train': 0.4999, 'test': 0.2501, 'cert': 0.25}
+seed 124 {'train': 0.4999, 'test': 0.2501, 'cert': 0.25}

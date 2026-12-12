@@ -1,0 +1,44 @@
+AFL floor 0: done at 27s; worst-hospital TRAINING loss pooled 0.3420 -> 0.1922; mean training loss 0.11237
+AFL floor 0.5: done at 49s; worst-hospital TRAINING loss pooled 0.3420 -> 0.1940; mean training loss 0.10847
+FedMinMax objective: done at 70s; worst-group TRAINING loss pooled 0.1894 -> 0.1879; mean training loss 0.11153
+  five highest-loss groups, pooled -> fedminmax: 0.189>0.188, 0.187>0.187, 0.184>0.184, 0.168>0.168, 0.165>0.165
+multicalibration fitted at 77s with 237 non-zero cell shifts
+  20/122 hospitals, 80s
+  40/122 hospitals, 83s
+  60/122 hospitals, 85s
+  80/122 hospitals, 88s
+  100/122 hospitals, 91s
+  120/122 hospitals, 94s
+seed 112: 122 hospitals
+      eps  delta                method  loss_harm  cal_harm_sig  either_sig  cal_point_above  nonlocal  mean_loss_diff  auroc_gain
+0   0.005  0.010                  pool          4             7          10               56       NaN         0.00312     0.00068
+1   0.005  0.010        pool certified          0             0           0                0      16.0         0.00004     0.00007
+2   0.005  0.010                  afl0         32            28          38               97       NaN         0.01009    -0.02656
+3   0.005  0.010        afl0 certified          0             0           0                0       7.0         0.00004    -0.00015
+4   0.005  0.010                afl0.5         16            14          22               72       NaN         0.00632    -0.01619
+5   0.005  0.010      afl0.5 certified          0             0           0                0       9.0         0.00007    -0.00034
+6   0.005  0.010             fedminmax         40            37          54              105       NaN         0.00997    -0.02721
+7   0.005  0.010   fedminmax certified          0             0           0                0       7.0         0.00006     0.00005
+8   0.005  0.010            multicalib          3             7           9               55       NaN         0.00299     0.00082
+9   0.005  0.010  multicalib certified          0             0           0                0      16.0         0.00003     0.00023
+10  0.010  0.015                  pool          1             2           2               32       NaN         0.00312     0.00068
+11  0.010  0.015        pool certified          0             0           0                0      58.0         0.00018     0.00152
+12  0.010  0.015                  afl0         14            22          25               80       NaN         0.01009    -0.02656
+13  0.010  0.015        afl0 certified          0             0           0                0      52.0         0.00068    -0.00259
+14  0.010  0.015                afl0.5          7            10          14               47       NaN         0.00632    -0.01619
+15  0.010  0.015      afl0.5 certified          0             0           0                0      56.0         0.00072    -0.00349
+16  0.010  0.015             fedminmax         10            15          18               91       NaN         0.00997    -0.02721
+17  0.010  0.015   fedminmax certified          0             0           0                0      51.0         0.00077    -0.00126
+18  0.010  0.015            multicalib          1             2           2               33       NaN         0.00299     0.00082
+19  0.010  0.015  multicalib certified          0             0           0                0      58.0         0.00012     0.00192
+20  0.020  0.020                  pool          0             1           1               21       NaN         0.00312     0.00068
+21  0.020  0.020        pool certified          0             0           0                0     105.0         0.00045     0.00376
+22  0.020  0.020                  afl0          5            17          18               65       NaN         0.01009    -0.02656
+23  0.020  0.020        afl0 certified          0             0           0                0     101.0         0.00231    -0.00848
+24  0.020  0.020                afl0.5          3             5           7               35       NaN         0.00632    -0.01619
+25  0.020  0.020      afl0.5 certified          0             0           0                0     102.0         0.00167    -0.00654
+26  0.020  0.020             fedminmax          1             4           5               70       NaN         0.00997    -0.02721
+27  0.020  0.020   fedminmax certified          0             0           0                0     102.0         0.00303    -0.00718
+28  0.020  0.020            multicalib          0             1           1               22       NaN         0.00299     0.00082
+29  0.020  0.020  multicalib certified          0             0           0                0     105.0         0.00032     0.00392
+total 96s
